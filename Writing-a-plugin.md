@@ -1,0 +1,91 @@
+Crawljax can easily be extended through plugins. Any programmer with basic Java knowledge can write plugins using the documentation on this page.
+
+## Types of Plugins
+The main interface is Plugin, which is extended by the different types of plugins. Each plugin type serves as an extension point that is called in a different phase of the Crawljax execution. To write a plugin you should implement one of the following plugin types.
+
+<table>
+	<tbody>
+		<tr>
+			<th>Type</th>
+			<th>Executed</th>
+			<th>Examples</th>
+		</tr>
+		<tr>
+			<td>PreCrawlingPlugin</td>
+			<td>Before the crawling</td>
+			<td>Login</td>
+		</tr>
+		<tr>
+			<td>OnNewStatePlugin</td>
+			<td>When a new state is found while crawling</td>
+			<td>Create Screenshots, Validate DOM</td>
+		</tr>
+		<tr>
+			<td>OnRevisitStatePlugin</td>
+			<td>When a state is revisited</td>
+			<td>Crawljax benchmarking</td>
+		</tr>
+		<tr>
+			<td>OnUrlLoadPlugin</td>
+			<td>After the initial URL is (re)loaded</td>
+			<td>Reset back-end state</td>
+		</tr>
+		<tr>
+			<td>OnInvariantViolationPlugin</td>
+			<td>When an invariant fails validation</td>
+			<td>Report builder</td>
+		</tr>
+		<tr>
+			<td>PreStateCrawlingPlugin</td>
+			<td>Before a new state is crawled</td>
+			<td>Logging candidate elements</td>
+		</tr>
+		<tr>
+			<td>PostCrawlingPlugin</td>
+			<td>After the crawling</td>
+			<td>Generating tests from the state machine</td>
+		</tr>
+		<tr>
+			<td>ProxyServerPlugin</td>
+			<td>Before the crawling, at the initialization of the core</td>
+			<td>Loading a custom proxy configuration in the used browser</td>
+		</tr>
+	</tbody>
+</table>
+
+Furthermore, if your plugin generates output in the form of files, it should implement the GenerateOutput inteface. This class gives you an easy way to get the absolute path the end-user would like to save any output files to.
+
+## Plugin invocation points
+![Plugin invocation points](https://raw.github.com/crawljax/crawljax.github.com/source/wiki_images/Crawljax_plugins_flow.png)
+In the picture above the different invocation points for the different type of plugins are visible, green boxes are the Plugins and the yellow boxes are the decisions / or operations of the core.
+
+## Example
+Imagine we would like to save each dynamic DOM state as a static HTML page. We can easily add this functionality to Crawljax by creating a plugin that implements the OnNewStatePlugin interface. When a new state is visited the onNewState method is called with a session object as its parameter. This allows us to get the current DOM from the browser and save it to a file:
+```
+package com.crawljax.plugins;
+
+import java.io.FileWriter;
+
+import com.crawljax.core.CrawlSession;
+import com.crawljax.core.plugin.OnNewStatePlugin;
+
+public class MirrorGenerator implements OnNewStatePlugin {
+
+	@Override
+	public void onNewState(CrawlSession session) {
+		try {
+			String dom = session.getBrowser().getDom();
+			String fileName = session.getCurrentState().getName();
+
+			/* last parameter is false because we don't want to append if the file exists */
+			FileWriter fw = new FileWriter(fileName, false);
+			fw.write(dom);
+			fw.close();
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+	}
+}
+```
+## Using the Plugin
+You can use this plugin by adding it to your CrawljaxConfiguration instance in your “runner class”. This is done using the addPlugin method it provides. Note that in each execution point, the plugins are executed in the same order in which they are added using the addPlugin method.
