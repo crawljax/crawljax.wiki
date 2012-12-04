@@ -61,7 +61,7 @@ In the picture above the different invocation points for the different type of p
 
 ## Example
 Imagine we would like to save each dynamic DOM state as a static HTML page. We can easily add this functionality to Crawljax by creating a plugin that implements the OnNewStatePlugin interface. When a new state is visited the onNewState method is called with a session object as its parameter. This allows us to get the current DOM from the browser and save it to a file:
-```
+```java
 package com.crawljax.plugins;
 
 import java.io.FileWriter;
