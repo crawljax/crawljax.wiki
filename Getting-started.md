@@ -1,7 +1,6 @@
 ## Requirements
-- Java (1.6)
-- IE or Firefox, or Chrome (and all browsers supported by Selenium 2 aka WebDriver)
-- Crawljax (jar and all of its dependencies)
+- Java (1.6 and higher)
+- IE or Firefox, or Chrome (and all browsers supported by [Selenium 2 aka WebDriver](http://seleniumhq.org/docs/03_webdriver.html))
 
 ## Using Crawljax Programatically
 The preferred way of configuring Crawljax is using a simple “runner class” written in Java (see the examples package).
