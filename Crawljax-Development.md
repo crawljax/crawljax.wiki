@@ -9,7 +9,7 @@ We use [Apache Maven](http://maven.apache.org) to build and manage the dependenc
 - run:
        ```mvn compile```
 
-- Eclipse needs to know the path to the local maven repository. You can either set the ```M2_REPO``` classpath variable to your {{{.m2/repository}}} folder within Eclipse, or tell mvn to do that for you via:
+- Eclipse needs to know the path to the local maven repository. You can either set the ```M2_REPO``` classpath variable to your ``.m2/repository`` folder within Eclipse, or tell mvn to do that for you via:
           ```mvn eclipse:configure-workspace -Declipse.workspace=<path-to-your-eclipse-workspace>```
 
 - to create the .classpath and .project files for Eclipse:
