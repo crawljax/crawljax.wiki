@@ -3,14 +3,6 @@
 - IE or Firefox, or Chrome (and all browsers supported by Selenium 2 aka WebDriver)
 - Crawljax (jar and all of its dependencies)
 
-## Running Crawljax from the command line
-Download the zip file and unpack it in a directory “crawljax”. From that directory run:
-
-`java -jar crawljax-versionnr.jar URL`
-
-where versionnr is the version of the crawljax downloaded and URL is the address of your website.
-In this case, crawljax will open the website in Firefox and click on the default elements (e.g., IMG, A, etc).
-
 ## Using Crawljax Programatically
 The preferred way of configuring Crawljax is using a simple “runner class” written in Java (see the examples package).
 
