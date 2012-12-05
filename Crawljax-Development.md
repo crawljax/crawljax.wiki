@@ -18,7 +18,8 @@ We use [Apache Maven](http://maven.apache.org) to build and manage the dependenc
 - import into Eclipse as an existing Java project
       File -> Import... -> "Existing Projects into Workspace"
 
-- You can start by trying out one of the example classes under src/main/java/com/crawljax/examples/
 
 - Alternatively, you can also directly checkout the code from GitHub within Eclipse:
 in that case run ```mvn eclipse:eclipse``` directly in your workspace after checkout, and refresh the project in Eclipse.
+
+- You can start by trying out one of the example classes under src/main/java/com/crawljax/examples/
