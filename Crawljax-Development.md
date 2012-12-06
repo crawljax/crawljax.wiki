@@ -1,6 +1,6 @@
 ## Requirements
 
-We use [Apache Maven](http://maven.apache.org) to build and manage the dependencies of Crawljax. You need a least version 3.0.3.
+We use [Apache Maven](http://maven.apache.org) version 3.0.3 or later to build and manage the dependencies of Crawljax. 
 
 ## Crawljax Development: through Maven/Eclipse 
 
