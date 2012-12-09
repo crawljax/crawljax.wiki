@@ -99,6 +99,6 @@ try {
 ```
 Crawljax core crawls and creates an internal state machine of the states and transitions. Note that it does not produce any output;
 
-To generate output, you can use the ``SaveCrawlSession`` plugin (see the ``SaveCrawlSessionExample``) or [write your own plugin](https://github.com/crawljax/crawljax/wiki/Writing-a-plugin).
+To generate output, you can use the ``SaveCrawlSession`` plugin (see the ``SaveCrawlSessionExample) or [write your own plugin](https://github.com/crawljax/crawljax/wiki/Writing-a-plugin).
 
 Happy crawling!
