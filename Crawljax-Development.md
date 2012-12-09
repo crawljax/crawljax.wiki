@@ -6,8 +6,7 @@ We use [Apache Maven](http://maven.apache.org) version 3.0.3 or later to build a
 
 - clone crawljax from GitHub
 
-- run:
-       ```mvn compile```
+- run: `mvn compile` . To make sure you get the latest version of Selenium, run `mvn compile -U`.
 
 - Make sure you have the [Maven Eclipse plugin](http://marketplace.eclipse.org/content/maven-integration-eclipse) installed from the Eclipse marketplace.
 
