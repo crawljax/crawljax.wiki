@@ -13,3 +13,5 @@ We use [Apache Maven](http://maven.apache.org) version 3.0.3 or later to build a
 - In Eclipse, go to *File* > *Import...*, and choose *Existing maven projects*. Find the Crawljax directory you have cloned and select it for import.
 
 - You can start by trying out one of the example classes under src/main/java/com/crawljax/examples/
+
+Alternatively, use Eclipse's git repository explorer to clone from github and import into Eclipse, and then in in Eclipse right click on project -> `Configure` -> `Convert to Maven Project.`
