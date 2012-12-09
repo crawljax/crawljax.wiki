@@ -1,11 +1,7 @@
-## Requirements
-- Java (1.6 and higher)
-- IE or Firefox, or Chrome (and all browsers supported by [Selenium WebDriver](http://seleniumhq.org/docs/03_webdriver.html))
-
 ## Using Crawljax Programatically
 The preferred way of configuring Crawljax is using a simple “runner class” written in Java (see the examples package).
 
-First create a Java project in your favourite IDE and add all the jar libraries in the “/lib” directory to the classpath. Create a class with a main method that configures Crawljax using its configuration API. The class can then start Crawljax and catch any exceptions it throws. Add a CrawlSpecification in which you configure what and how Crawljax should crawl. In this example we will crawl www.google.com:
+First create a Java project in your favourite IDE and add all the jar libraries in the “/lib” directory to the classpath. If you are familiar with Maven [follow these steps](https://github.com/crawljax/crawljax/wiki/Crawljax-Development) instead. Create a class with a main method that configures Crawljax through its configuration API. The class can then start Crawljax and catch any exceptions thrown. To change the default crawling behaviour, you can add a ``CrawlSpecification`` in which you  specify what and how Crawljax should crawl your site. In this example we will crawl www.google.com:
 
 ```java
 CrawlSpecification crawler = new CrawlSpecification("http://www.google.com");
