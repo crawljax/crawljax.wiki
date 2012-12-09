@@ -73,10 +73,15 @@ Add the created CrawlSpecification
 ```java
 config.setCrawlSpecification(crawler);
 ```
-By default Crawljax crawls in Firefox using the FirefoxDriver from WebDriver. If you would like to run Crawljax in a different browser (ie, Chrome):
+
+We can specify the browser (ie, chrome, firefox, ...) that should be used for crawling:
+
 ```java
-config.setBrowser(BrowserType.ie);
+config.setBrowser(BrowserType.firefox);
 ```
+
+Firefox is the default browser in Crawljax (See also [WebDriver browsers](http://seleniumhq.org/docs/03_webdriver.html#selenium-webdriver-s-drivers)).
+
 Now we are ready to run Crawljax:
 ```java
 CrawljaxController crawljax = new CrawljaxController(config);
@@ -94,4 +99,6 @@ try {
 ```
 Crawljax core crawls and creates an internal state machine of the states and transitions. Note that it does not produce any output;
 
-To generate output, you can use one of the available plugins (for instance CrawlOverview), or write your own plugin.
+To generate output, you can use the ``SaveCrawlSession`` plugin (see the ``SaveCrawlSessionExample``) or [write your own plugin](https://github.com/crawljax/crawljax/wiki/Writing-a-plugin).
+
+Happy crawling!
