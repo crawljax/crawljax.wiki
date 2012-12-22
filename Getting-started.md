@@ -1,7 +1,19 @@
-## Using Crawljax Programatically
-The preferred way of configuring Crawljax is using a simple “runner class” written in Java (see the examples package).
+## Getting Crawljax
+You can either use Crawljax via Maven or by downloading the zip.
 
-First create a Java project in your favourite IDE and add all the jar libraries in the “/lib” directory to the classpath. If you are familiar with Maven [follow these steps](https://github.com/crawljax/crawljax/wiki/Crawljax-Development) instead. Create a class with a main method that configures Crawljax through its configuration API. The class can then start Crawljax and catch any exceptions thrown. To change the default crawling behaviour, you can add a ``CrawlSpecification`` in which you  specify what and how Crawljax should crawl your site. In this example we will crawl www.google.com:
+#### Maven
+If you are familiar Maven, you can declare crawljax as a Maven dependency in your pom.xml. For details see [this page](https://github.com/crawljax/crawljax/wiki).
+
+#### Downloading Crawljax
+You can also [download](http://crawljax.com/downloads/) crawljax and all the dependencies if you are not a Maven user. Extract the zip file and add all the jar libraries in the “/lib” directory to your classpath. 
+
+#### Crawljax API
+
+The JavaDoc API of the latest release is [available online](http://crawljax.com/apidocs/). 
+
+## Using Crawljax Programatically
+The preferred way of configuring Crawljax is using a simple “runner class” written in Java (see the examples package in Crawljax code). 
+Create a class with a ``main`` method that configures Crawljax through its [configuration API](http://crawljax.com/apidocs/com/crawljax/core/configuration/CrawljaxConfiguration.html). To change the default crawling behaviour, you can add a [CrawlSpecification](http://crawljax.com/apidocs/com/crawljax/core/configuration/CrawlSpecification.html) in which you can configure how Crawljax should crawl your site. In this example we will crawl www.google.com:
 
 ```java
 CrawlSpecification crawler = new CrawlSpecification("http://www.google.com");
@@ -14,7 +26,8 @@ The general method to define which elements Crawljax should click and which it s
 1. Select a (large) set of elements to click to get good coverage. For example: often all anchor tags should be clicked.
 2. Exclude elements from the set which should NOT be clicked.
 
-We want Crawljax to do a full exploration of the website. Crawljax should therefore click on all the anchor elements.
+We want Crawljax to do a full exploration of the website. Crawljax should therefore click on all the anchor elements (we can define any element type as a candiate clickable in Crawljax, for example, ``div``, ``span``, etc).
+
 ```java
 // click all anchor elements
 crawler.click("a");
