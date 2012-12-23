@@ -4,7 +4,7 @@ This page contains some more advanced examples of using Crawljax.
 
 Crawling even a small blog site can take several minutes. This is due to the huge number of states even the simplest blogging sites like [Octopress](octopress.org) and [Wordpress](wordpress.org) have. Luckily, Crawljax can run multiple browsers in parallel, offering a huge speed-up in the overal process.
 
-To configure a Browser pool, specify the number of threads and browsers you'd like to use in a [ThreadConfiguration](https://github.com/crawljax/crawljax/blob/master/src/main/java/com/crawljax/core/configuration/ThreadConfiguration.java).
+To configure a Browser pool, specify the number of threads and browsers you'd like to use in a [ThreadConfiguration](https://github.com/crawljax/crawljax/blob/master/src/main/java/com/crawljax/core/configuration/ThreadConfiguration.java). You can then add the ThreadConfiguration to your [CrawljaxConfiguration](https://github.com/crawljax/crawljax/blob/master/src/main/java/com/crawljax/core/configuration/CrawljaxConfiguration.java).
 
 Here's an example:
 
