@@ -98,19 +98,10 @@ Firefox is the default browser in Crawljax (See also [WebDriver browsers](http:/
 Now we are ready to run Crawljax:
 ```java
 CrawljaxController crawljax = new CrawljaxController(config);
-
-try {
-    crawljax.run();
-} catch (ConfigurationException e) {
-    e.printStackTrace();
-    System.exit(1);
-} catch (CrawljaxException e) {
-    e.printStackTrace();
-    System.exit(1);
-}
+crawljax.run();
 ```
-Crawljax core crawls and creates an internal state machine of the states and transitions. Note that it does not produce any output;
+Crawljax core crawls and creates an internal state machine of the states and transitions. Note that it does not produce any output. To generate output, you can use the ``SaveCrawlSession`` plugin (see the ``SaveCrawlSessionExample``) or [write your own plugin](https://github.com/crawljax/crawljax/wiki/Writing-a-plugin).
 
-To generate output, you can use the ``SaveCrawlSession`` plugin (see the ``SaveCrawlSessionExample``) or [write your own plugin](https://github.com/crawljax/crawljax/wiki/Writing-a-plugin).
+You can also checkout some our [Advanced examples page](Advanced-examples).
 
 Happy crawling!
