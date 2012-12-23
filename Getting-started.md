@@ -104,7 +104,6 @@ try {
 } catch (ConfigurationException e) {
     e.printStackTrace();
     System.exit(1);
-}
 } catch (CrawljaxException e) {
     e.printStackTrace();
     System.exit(1);
