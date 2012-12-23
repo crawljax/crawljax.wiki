@@ -22,15 +22,16 @@ The maven dependency of Crawljax comes without a Logger implementation for the [
 This will print *all* output to the console. You can tame the output by creating a [Logback configuration file](http://logback.qos.ch/manual/configuration.html).
 
 ## Using Crawljax
-- [Getting started guide](https://github.com/crawljax/crawljax/wiki/Getting-started)
+- [Getting started guide](Getting-started)
+- [Advanced examples](Advanced-examples)
 - [Crawljax JavaDoc API](http://crawljax.com/apidocs/)
 
 ## Writing Plugins
 - [Writing a Crawljax plugin](https://github.com/crawljax/crawljax/wiki/Writing-a-plugin)
 
 ## Working on Crawljax code
-- [Development guide (Maven/Eclipse)](https://github.com/crawljax/crawljax/wiki/Crawljax-Development)
-- [Development disciplines](https://github.com/crawljax/crawljax/wiki/Development-Disciplines)
+- [Development guide (Maven/Eclipse)](Crawljax-Development)
+- [Development disciplines](Development-Disciplines)
 
 ## Selenium WebDriver
 Crawljax uses [Selenium WebDriver](http://seleniumhq.org/docs/03_webdriver.html) APIs to drive [different browsers](http://seleniumhq.org/docs/03_webdriver.html#selenium-webdriver-s-drivers) (e.g., Firefox, Chrome, IE, ...). See also the WebDriver [FAQ](http://code.google.com/p/selenium/wiki/FrequentlyAskedQuestions).
