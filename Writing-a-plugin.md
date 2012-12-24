@@ -90,5 +90,7 @@ public class MirrorGenerator implements OnNewStatePlugin {
 ## Using the Plugin
 You can use this plugin by adding it to your CrawljaxConfiguration instance in your “runner class”. This is done using the addPlugin method it provides. Note that in each execution point, the plugins are executed in the same order in which they are added using the addPlugin method.
 
-## Examples
-* [Overview-plugin](https://github.com/crawljax/crawloverview-plugin)
+## Plugin Examples
+
+* [Overview plugin](https://github.com/crawljax/crawloverview-plugin)
+* [Proxy plugin](https://github.com/crawljax/proxy-plugin)
