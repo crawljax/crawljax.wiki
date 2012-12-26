@@ -1,5 +1,9 @@
 Crawljax can easily be extended through plugins. Any programmer with basic Java knowledge can write plugins using the documentation on this page.
 
+## Plugin Template Generator
+
+If you are comfortable with Maven, you can start by generating a Crawljax [plugin project](https://github.com/crawljax/crawljax-mvn-archtypes/blob/master/README.md}. The generated sample project includes the example plugin used in this tutorial.
+
 ## Types of Plugins
 The main interface is Plugin, which is extended by the different types of plugins. Each plugin type serves as an extension point that is called in a different phase of the Crawljax execution. To write a plugin you should implement one of the following plugin types.
 
@@ -89,10 +93,6 @@ public class MirrorGenerator implements OnNewStatePlugin {
 ```
 ## Using the Plugin
 You can use this plugin by adding it to your CrawljaxConfiguration instance in your “runner class”. This is done using the addPlugin method it provides. Note that in each execution point, the plugins are executed in the same order in which they are added using the addPlugin method.
-
-## Maven
-
-If you use Maven, you can use the Crawljax plugin parent POM. For further instructions see [this page](https://github.com/crawljax/plugins-parent-pom/blob/master/README.md).
 
 ## Plugin Examples
 
