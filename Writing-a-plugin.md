@@ -2,7 +2,7 @@ Crawljax can easily be extended through plugins. Any programmer with basic Java 
 
 ## Plugin Template Generator
 
-If you are comfortable with Maven, you can start by generating a Crawljax [plugin project](https://github.com/crawljax/crawljax-mvn-archtypes/blob/master/README.md). The generated sample project includes the example plugin used in this tutorial.
+If you are comfortable with Maven, you can start by [generating a Crawljax plugin project](https://github.com/crawljax/crawljax-mvn-archtypes/blob/master/README.md). The generated sample project includes the example plugin used in this tutorial.
 
 ## Types of Plugins
 The main interface is Plugin, which is extended by the different types of plugins. Each plugin type serves as an extension point that is called in a different phase of the Crawljax execution. To write a plugin you should implement one of the following plugin types.
