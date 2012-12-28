@@ -1,10 +1,4 @@
-## Releases
-
 All Crawljax artifacts use the [Maven Release Plugin](http://maven.apache.org/maven-release/maven-release-plugin/) for making releases.
-
-    mvn release:clean
-    mvn release:prepapre
-    mvn release:preform
 
 ## Deployment Strategy
 
@@ -14,3 +8,15 @@ Crawljax related artifacts should be deployed to Maven repositories as follows:
 2. Otherwise, it is deployed to [crawljax-mvn-repo](https://github.com/crawljax/crawljax-mvn-repo). Of course we first need to make sure that the missing third-party artifacts are deployed in crawljax-mvn-repo.
 
 This holds for releases as well as snapshots.
+
+### Releases
+
+
+    mvn release:clean
+    mvn release:prepapre
+    mvn release:preform
+
+### Snapshots
+
+   mvn clean deploy
+
