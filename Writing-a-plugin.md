@@ -73,15 +73,13 @@ import java.io.FileWriter;
 import com.crawljax.core.CrawlSession;
 import com.crawljax.core.plugin.OnNewStatePlugin;
 
-public class MirrorGenerator implements OnNewStatePlugin {
+public class SamplePlugin implements OnNewStatePlugin {
 
 	@Override
 	public void onNewState(CrawlSession session) {
 		try {
 			String dom = session.getBrowser().getDom();
-			String fileName = session.getCurrentState().getName();
-
-			/* last parameter is false because we don't want to append if the file exists */
+			String fileName = session.getCurrentState().getName() + ".html";
 			FileWriter fw = new FileWriter(fileName, false);
 			fw.write(dom);
 			fw.close();
