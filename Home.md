@@ -32,6 +32,7 @@ This will print *all* output to the console. You can tame the output by creating
 ## Working on Crawljax code
 - [Development guide (Maven/Eclipse)](wiki/Crawljax-Development)
 - [Development disciplines](wiki/Development-Disciplines)
+- [Release Policy](https://github.com/crawljax/crawljax/wiki/Release-policy)
 
 ## Selenium WebDriver
 Crawljax uses [Selenium WebDriver](http://seleniumhq.org/docs/03_webdriver.html) APIs to drive [different browsers](http://seleniumhq.org/docs/03_webdriver.html#selenium-webdriver-s-drivers) (e.g., Firefox, Chrome, IE, ...). See also the WebDriver [FAQ](http://code.google.com/p/selenium/wiki/FrequentlyAskedQuestions).
