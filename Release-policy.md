@@ -14,7 +14,7 @@ This holds for releases as well as snapshots.
 
     mvn release:clean
     mvn release:prepapre
-    mvn release:preform
+    mvn release:perform
 
 ### Snapshots
 
