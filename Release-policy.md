@@ -18,5 +18,5 @@ This holds for releases as well as snapshots.
 
 ### Snapshots
 
-   mvn clean deploy
+    mvn clean deploy
 
