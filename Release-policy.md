@@ -20,3 +20,15 @@ This holds for releases as well as snapshots.
 
     mvn clean deploy
 
+## Updating the website
+
+Once a release is made, the following items need to be updated:
+
+### JavaDoc APIs
+
+The [latest release API](http://crawljax.com/apidocs/) need to be updated with ``target/checkout/target/apidocs``
+
+### Crawljax Zip
+
+The [downloads page](http://crawljax.com/downloads/) needs to be updated with the new zip file that contains the crawljax release (jar, source, javadoc) and all of the dependencies.
+
