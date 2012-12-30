@@ -16,6 +16,8 @@ This holds for releases as well as snapshots.
     mvn release:prepapre
     mvn release:perform
 
+When releasing to Central, make sure to promote (close/release) the artifact on [oss.sonatype.org](https://oss.sonatype.org) after a successful ``release:perform``.
+
 ### Snapshots
 
     mvn clean deploy
@@ -31,4 +33,3 @@ The [latest release API](http://crawljax.com/apidocs/) need to be updated with `
 ### Crawljax Zip
 
 The [downloads page](http://crawljax.com/downloads/) needs to be updated with the new zip file that contains the crawljax release (jar, source, javadoc) and all of the dependencies.
-
