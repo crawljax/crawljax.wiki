@@ -1,5 +1,5 @@
 ## Crawljax Maven Central Repository
-Most Crawljax Maven artifacts are available directly in the central Maven repository: [http://repo1.maven.org/maven2/com/crawljax/](http://repo1.maven.org/maven2/com/crawljax/)
+Most Crawljax artifacts are available directly in the [Central Maven repository](http://search.maven.org/#browse%7C1186708423).
 
 To include Crawljax in your project, you can declare it as a Maven dependency:
 
