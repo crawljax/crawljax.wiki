@@ -6,7 +6,7 @@ To include Crawljax in your project, you can declare it as a Maven dependency:
 	<dependency>
 		<groupId>com.crawljax</groupId>
 		<artifactId>crawljax</artifactId>
-		<version>2.1</version>
+		<version>2.2</version>
 	</dependency>
 
 
