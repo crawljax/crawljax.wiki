@@ -9,6 +9,18 @@ Crawljax related artifacts should be deployed to Maven repositories as follows:
 
 This holds for releases as well as snapshots.
 
+## Releasing Parent POMs
+
+The hierarchy of the poms in Crawljax is as follows:
+
+* Crawljax [parent-pom](https://github.com/crawljax/parent-pom) inherits from sonatype [oss-parent](http://repo1.maven.org/maven2/org/sonatype/oss/oss-parent/)
+* [crawljax](https://github.com/crawljax/crawljax) and [plugins-parent-pom](https://github.com/crawljax/plugins-parent-pom) inherit from crawljax [parent-pom](https://github.com/crawljax/parent-pom)
+* All plugin poms inherit from [plugins-parent-pom](https://github.com/crawljax/plugins-parent-pom)
+
+The ``version`` of [parent-pom](https://github.com/crawljax/parent-pom) reflects the version of the last Crawljax release. Therefore, before releasing Crawljax, the parent-pom should be released first.
+
+## Maven Release Commands
+
 ### Releases
 
 
