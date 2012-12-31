@@ -1,3 +1,6 @@
+## Crawljax Maven Central Repository
+Most Crawljax Maven artifacts are available directly in the central Maven repository: [http://repo1.maven.org/maven2/com/crawljax/](http://repo1.maven.org/maven2/com/crawljax/)
+
 To include Crawljax in your project, you can declare it as a Maven dependency:
 
 	<dependency>
@@ -6,6 +9,11 @@ To include Crawljax in your project, you can declare it as a Maven dependency:
 		<version>2.1</version>
 	</dependency>
 
+
+## Crawljax Maven Repository
+A few plugin artifacts have dependencies that are not available in Maven central repository. Those plugins are available in our [Crawljax Maven repository](https://github.com/crawljax/crawljax-mvn-repo).
+
+## Crawljax Logger
 The maven dependency of Crawljax comes without a Logger implementation for the [SLF4J-api](http://www.slf4j.org). To see the log, you have to provide one yourself. We like to use [Logback](http://logback.qos.ch). To use the default Logback configuration to see Crawljax output, just declare the Logback dependency in you pom:
 
     <dependency>
