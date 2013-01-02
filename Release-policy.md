@@ -13,11 +13,10 @@ This holds for releases as well as snapshots.
 
 The hierarchy of the poms in Crawljax is as follows:
 
-* Crawljax [parent-pom](https://github.com/crawljax/parent-pom) inherits from sonatype [oss-parent](http://repo1.maven.org/maven2/org/sonatype/oss/oss-parent/)
-* [crawljax](https://github.com/crawljax/crawljax) and [plugins-parent-pom](https://github.com/crawljax/plugins-parent-pom) inherit from crawljax [parent-pom](https://github.com/crawljax/parent-pom)
-* All plugin poms inherit from [plugins-parent-pom](https://github.com/crawljax/plugins-parent-pom)
+* Crawljax [parent-pom](https://github.com/crawljax/crawljax/blob/master/pom.xml) inherits from sonatype [oss-parent](http://repo1.maven.org/maven2/org/sonatype/oss/oss-parent/)
+* All crawljax artifacts inherit from crawljax [parent-pom](https://github.com/crawljax/crawljax/blob/master/pom.xml)
+* All Crawljax plugins inherit from [plugins-parent-pom](https://github.com/crawljax/crawljax/blob/master/plugin-parent-pom/pom.xml)
 
-The ``version`` of [parent-pom](https://github.com/crawljax/parent-pom) reflects the version of the last Crawljax release. Therefore, before releasing Crawljax, the parent-pom should be released first.
 
 ## Maven Release Commands
 
