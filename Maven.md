@@ -1,4 +1,6 @@
-## Central Maven Repository
+## Maven Repositories
+
+### Central Maven Repository
 Most Crawljax artifacts are available directly in the [Central Maven repository](http://search.maven.org/#search%7Cga%7C1%7Ccrawljax).
 
 To include Crawljax in your project, you can declare it as a Maven dependency:
@@ -10,7 +12,7 @@ To include Crawljax in your project, you can declare it as a Maven dependency:
 	</dependency>
 
 
-## Crawljax Maven Repository
+### Crawljax Maven Repository
 A few plugin artifacts have dependencies that are not available in Maven central repository. Those plugins are available in our [Crawljax Maven repository](https://github.com/crawljax/crawljax-mvn-repo).
 
 ## Crawljax Logger
@@ -23,3 +25,7 @@ The maven dependency of Crawljax comes without a Logger implementation for the [
     </dependency>
 
 This will print *all* output to the console. You can tame the output by creating a [Logback configuration file](http://logback.qos.ch/manual/configuration.html).
+
+## Crawljax Maven Archetype
+
+It is possible to [generate a Crawljax project template](https://github.com/crawljax/crawljax/blob/master/plugin-archtype/README.md) through the Crawljax Maven archetype. The generated project includes the example used in [this tutorial](https://github.com/crawljax/crawljax/wiki/Writing-a-plugin), which you can use as a starting point.
