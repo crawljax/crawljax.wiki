@@ -28,4 +28,4 @@ This will print *all* output to the console. You can tame the output by creating
 
 ## Crawljax Maven Archetype
 
-It is possible to [generate a Crawljax project template](https://github.com/crawljax/crawljax/blob/master/plugin-archtype/README.md) through the Crawljax Maven archetype. The generated project includes the example used in [this tutorial](https://github.com/crawljax/crawljax/wiki/Writing-a-plugin), which you can use as a starting point.
+It is possible to [generate a Crawljax project template](https://github.com/crawljax/crawljax/blob/master/plugin-archetype/README.md) through the Crawljax Maven archetype. The generated project includes the example used in [this tutorial](https://github.com/crawljax/crawljax/wiki/Writing-a-plugin), which you can use as a starting point.
