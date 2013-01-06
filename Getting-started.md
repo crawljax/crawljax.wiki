@@ -2,9 +2,11 @@
 You can either use Crawljax via Maven or by downloading the zip.
 
 #### Maven
-If you are familiar Maven, you can declare crawljax as a Maven dependency in your pom.xml. For details see [this page](https://github.com/crawljax/crawljax/wiki/Maven). 
+If you are familiar Maven, you can declare crawljax as a Maven dependency in your pom.xml. 
 
-It is also possible to automatically [generate a Crawljax skeleton project](https://github.com/crawljax/crawljax/blob/master/plugin-archtype/README.md). The generated sample project includes the running example used in this tutorial.
+It is also possible to automatically generate a Crawljax skeleton project. The generated sample project includes the running example used in this tutorial.
+
+For details see the [this page](https://github.com/crawljax/crawljax/wiki/Maven). 
 
 #### Downloading Crawljax
 You can also [download](http://crawljax.com/downloads/) crawljax and all the dependencies if you are not a Maven user. Extract the zip file and add all the jar libraries in the “/lib” directory to your classpath. 
