@@ -4,14 +4,13 @@ We use [Apache Maven](http://maven.apache.org) version 3.0.3 or later to build a
 
 ## Crawljax Development: through Maven/Eclipse 
 
-- clone crawljax from GitHub
+- clone crawljax from GitHub.
 
-- run: `mvn compile` . To make sure you get the latest version of Selenium, run `mvn compile -U`.
+- run: `mvn install`. To make sure you get the latest version of Selenium WebDriver, run `mvn install -U`.
 
 - Make sure you have the [Maven Eclipse plugin](http://marketplace.eclipse.org/content/maven-integration-eclipse) installed from the Eclipse marketplace.
 
-- In Eclipse, go to *File* > *Import...*, and choose *Existing maven projects*. Find the Crawljax directory you have cloned and select it for import.
+- In Eclipse, go to *File* > *Import...*, and choose *Existing maven projects*. Find the Crawljax directory you have cloned and select it for import. Crawljax is now a multi-module project, so select all the modules you need. The crawling engine is in the core module.
 
-- You can start by trying out one of the example classes under src/main/java/com/crawljax/examples/
+- You can also have a look at one of the example classes in the example module.
 
-Alternatively, use Eclipse's git repository explorer to clone from github and import into Eclipse, and then in  Eclipse right click on project -> `Configure` -> `Convert to Maven Project.`
