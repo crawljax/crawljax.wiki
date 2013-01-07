@@ -19,16 +19,6 @@ General information about the project can be found on the [Crawljax website](htt
 - [Development disciplines](wiki/Development-Disciplines)
 - [Release Policy](https://github.com/crawljax/crawljax/wiki/Release-policy)
 
-### Testing
-To run the tests you can use the regular Maven command
-
-	mvn test
-	
-This will run all fast (browserless) unit tests. 
-
-To run all the tests, including the slower (browser-dependent) tests, run:
-
-	mvn test -P integrationtests
 
 
 ## Selenium WebDriver
