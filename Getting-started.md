@@ -11,6 +11,9 @@ For details see the [this page](https://github.com/crawljax/crawljax/wiki/Maven)
 #### Downloading Crawljax
 You can also [download](http://crawljax.com/downloads/) crawljax and all the dependencies if you are not a Maven user. Extract the zip file and add all the jar libraries in the “/lib” directory to your classpath. 
 
+#### Command-line
+For running Crawljax from the command-line see [this page](https://github.com/crawljax/crawljax/blob/master/cli/README.md).
+
 #### Crawljax API
 
 The JavaDoc API of the latest release is [available online](http://crawljax.com/apidocs/). 
