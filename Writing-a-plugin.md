@@ -22,8 +22,8 @@ The main interface is Plugin, which is extended by the different types of plugin
 
 		<tr>
 			<td>PreCrawlingPlugin</td>
-			<td>Before the crawling</td>
-			<td>Login</td>
+			<td>Before loading the URL</td>
+			<td>Goto a login URL and log in</td>
 		</tr>
 		<tr>
 			<td>OnUrlLoadPlugin</td>
@@ -43,19 +43,19 @@ The main interface is Plugin, which is extended by the different types of plugin
 		</tr>
 		<tr>
 			<td>OnInvariantViolationPlugin</td>
-			<td>When an invariant fails validation</td>
-			<td>Report builder</td>
+			<td>When an invariant violation is detected</td>
+			<td>Root-cause analysis, report the failed invariant</td>
 		</tr>
 
 		<tr>
 			<td>OnNewStatePlugin</td>
-			<td>When a new state is found while crawling</td>
-			<td>Create Screenshots, Validate DOM</td>
+			<td>When a new state is detected during crawling</td>
+			<td>Take screenshots, validate DOM tree</td>
 		</tr>
 		<tr>
 			<td>OnRevisitStatePlugin</td>
 			<td>When a state is revisited</td>
-			<td>Crawljax benchmarking</td>
+			<td>Benchmarking, analysis</td>
 		</tr>
 		<tr>
 			<td>PreStateCrawlingPlugin</td>
@@ -65,7 +65,7 @@ The main interface is Plugin, which is extended by the different types of plugin
 		<tr>
 			<td>PostCrawlingPlugin</td>
 			<td>After the crawling</td>
-			<td>Generating tests from the state machine</td>
+			<td>Generating test cases from the state-flow graph</td>
 		</tr>
 	</tbody>
 </table>
