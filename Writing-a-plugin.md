@@ -26,9 +26,25 @@ The main interface is Plugin, which is extended by the different types of plugin
 			<td>Login</td>
 		</tr>
 		<tr>
+			<td>OnUrlLoadPlugin</td>
+			<td>After the initial URL is (re)loaded</td>
+			<td>Reset back-end state</td>
+		</tr>
+		<tr>
+			<td>OnFireEventFailedPlugin</td>
+			<td>Afte firing an event</td>
+			<td>Root-cause analysis when the fired event fails</td>
+		</tr>
+
+		<tr>
 			<td>DomChangeNotifierPlugin</td>
 			<td>After firing an event</td>
 			<td>Notify the crawler if the state after the event is a new state (boolean). Can be used to override the default dom comparison of Crawljax.</td>
+		</tr>
+		<tr>
+			<td>OnInvariantViolationPlugin</td>
+			<td>When an invariant fails validation</td>
+			<td>Report builder</td>
 		</tr>
 
 		<tr>
@@ -40,16 +56,6 @@ The main interface is Plugin, which is extended by the different types of plugin
 			<td>OnRevisitStatePlugin</td>
 			<td>When a state is revisited</td>
 			<td>Crawljax benchmarking</td>
-		</tr>
-		<tr>
-			<td>OnUrlLoadPlugin</td>
-			<td>After the initial URL is (re)loaded</td>
-			<td>Reset back-end state</td>
-		</tr>
-		<tr>
-			<td>OnInvariantViolationPlugin</td>
-			<td>When an invariant fails validation</td>
-			<td>Report builder</td>
 		</tr>
 		<tr>
 			<td>PreStateCrawlingPlugin</td>
