@@ -15,10 +15,22 @@ The main interface is Plugin, which is extended by the different types of plugin
 			<th>Examples</th>
 		</tr>
 		<tr>
+			<td>ProxyServerPlugin</td>
+			<td>Before the crawling, at the initialization of the core</td>
+			<td>Loading a custom proxy configuration in the used browser</td>
+		</tr>
+
+		<tr>
 			<td>PreCrawlingPlugin</td>
 			<td>Before the crawling</td>
 			<td>Login</td>
 		</tr>
+		<tr>
+			<td>DomChangeNotifierPlugin</td>
+			<td>After firing an event</td>
+			<td>Notify the crawler if the state after the event is a new state (boolean). Can be used to override the default dom comparison of Crawljax.</td>
+		</tr>
+
 		<tr>
 			<td>OnNewStatePlugin</td>
 			<td>When a new state is found while crawling</td>
@@ -49,11 +61,6 @@ The main interface is Plugin, which is extended by the different types of plugin
 			<td>After the crawling</td>
 			<td>Generating tests from the state machine</td>
 		</tr>
-		<tr>
-			<td>ProxyServerPlugin</td>
-			<td>Before the crawling, at the initialization of the core</td>
-			<td>Loading a custom proxy configuration in the used browser</td>
-		</tr>
 	</tbody>
 </table>
 
@@ -61,7 +68,7 @@ Furthermore, if your plugin generates output in the form of files, it should imp
 
 ## Plugin invocation points
 ![Plugin invocation points](https://raw.github.com/crawljax/crawljax.github.com/source/wiki_images/Crawljax_plugins_flow.png)
-In the picture above the different invocation points for the different type of plugins are visible, green boxes are the Plugins and the yellow boxes are the decisions / or operations of the core.
+In the picture above the different invocation points for the different type of plugins are visible, blue boxes are the Plugin points and the yellow boxes are some of the decisions / or operations of the core.
 
 ## Example
 Imagine we would like to save each dynamic DOM state as a static HTML page. We can easily add this functionality to Crawljax by creating a plugin that implements the OnNewStatePlugin interface. When a new state is visited the onNewState method is called with a session object as its parameter. This allows us to get the current DOM from the browser and save it to a file:
