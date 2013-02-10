@@ -19,7 +19,9 @@ General information about the project can be found on the [Crawljax website](htt
 - [Development disciplines](wiki/Development-Disciplines)
 - [Release Policy](https://github.com/crawljax/crawljax/wiki/Release-policy)
 
-
+### Continuous Integration and Code Quality Management
+- [Jenkins](http://jenkins.crawljax.com)
+- [Sonar](http://sonar.crawljax.com)
 
 ## Selenium WebDriver
 Crawljax uses [Selenium WebDriver](http://seleniumhq.org/docs/03_webdriver.html) APIs to drive [different browsers](http://seleniumhq.org/docs/03_webdriver.html#selenium-webdriver-s-drivers) (e.g., Firefox, Chrome, IE, ...). See also the WebDriver [FAQ](http://code.google.com/p/selenium/wiki/FrequentlyAskedQuestions).
