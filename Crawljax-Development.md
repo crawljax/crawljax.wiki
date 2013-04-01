@@ -14,3 +14,9 @@ We use [Apache Maven](http://maven.apache.org) version 3.0.3 or later to build a
 
 - You can also have a look at one of the example classes in the example module.
 
+## Formatting code
+
+Format the code according to the ``eclipse-formatter.xml`` file in the root dir.
+To automatically format your code on each save in Eclipse:
+
+- Under Preferences, choose Java --> Editor --> Save Actions. Check the "Perform the selected actions on save", and check the "Format source code" box.
