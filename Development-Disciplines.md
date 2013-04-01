@@ -1,10 +1,3 @@
-## Formatting code
-
-Format the code according to the ``eclipse-formatter.xml`` file in the root dir.
-To automatically format your code on each save in Eclipse:
-
-- Under Preferences, choose Java --> Editor --> Save Actions. Check the "Perform the selected actions on save", and check the "Format source code" box.
-
 ## Testing
 To run the tests you can use the regular Maven command:
 
