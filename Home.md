@@ -3,14 +3,14 @@ Welcome to the crawljax wiki!
 General information about the project can be found on the [Crawljax website](http://crawljax.com).
 
 ## Using Crawljax
-- [Getting started guide](Getting-started)
+- [[Getting-started]]
 - [Crawljax JavaDoc API](http://crawljax.com/apidocs/)
 
 ## Writing Plugins
 - [Writing a Crawljax plugin](Writing-a-plugin)
 
 ## Contributing
-- [Contributiong guide](contributing)
+- [[contributing]]
 - [Continuous Integration: Jenkins](http://jenkins.crawljax.com)
 - [Code Quality Management: Sonar](http://sonar.crawljax.com)
 
