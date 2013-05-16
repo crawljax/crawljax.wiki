@@ -10,7 +10,7 @@ General information about the project can be found on the [Crawljax website](htt
 - [Writing a Crawljax plugin](Writing-a-plugin)
 
 ## Contributing
-- [[contributing]]
+- [[Contributing to Crawljax code]]
 - [Continuous Integration: Jenkins](http://jenkins.crawljax.com)
 - [Code Quality Management: Sonar](http://sonar.crawljax.com)
 
