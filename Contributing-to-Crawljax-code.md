@@ -61,4 +61,4 @@ The hierarchy of the poms in Crawljax is as follows:
 
 1. Use the Maven release plugin.
 2. Once a release is made, the following items need to be updated:
-3.  The [latest release API](http://crawljax.com/apidocs/) need to be updated with `target/checkout/target/apidocs`
+  The [latest release API](http://crawljax.com/apidocs/) need to be updated with `target/checkout/target/apidocs`
