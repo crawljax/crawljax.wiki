@@ -7,7 +7,7 @@ General information about the project can be found on the [Crawljax website](htt
 - [Crawljax JavaDoc API](http://crawljax.com/apidocs/)
 
 ## Writing Plugins
-- [Writing a Crawljax plugin](Writing-a-plugin)
+- [Writing a Crawljax plugin](Writing a plugin)
 
 ## Contributing
 - [[Contributing to Crawljax code]]
