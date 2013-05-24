@@ -58,5 +58,5 @@ You can enable this plugin using the `addPlugin` method in the configuration bui
 ## Plugin Examples
 
 * [Example plugin](https://github.com/crawljax/crawljax/blob/master/examples/src/main/java/com/crawljax/examples/PluginExample.java)
-* [Overview plugin](https://github.com/crawljax/crawloverview-plugin)
+* [Overview plugin](https://github.com/crawljax/crawljax/tree/master/plugins/crawloverview-plugin)
 * [Proxy plugin](https://github.com/crawljax/proxy-plugin)
