@@ -11,8 +11,7 @@ The main interface is Plugin, which is extended by the different types of plugin
 
 Type 						| Executed | Examples
 ---------------------------	| -------- | --------
-ProxyServerPlugin			| Before the crawling, at the initialization of the core  | Loading a custom proxy configuration in the used browser
-PreCrawlingPlugin			| Before loading the URL | Goto a login URL and log in
+PreCrawlingPlugin			| Before loading the URL | Goto a login URL and log in, Loading a custom proxy configuration to intercept the request/response
 OnUrlLoadPlugin				| After the initial URL is (re)loaded | Reset back-end state
 OnFireEventFailedPlugin 	| Afte firing an event | Root-cause analysis when the fired event fails
 DomChangeNotifierPlugin 	| After firing an event | Notify the crawler if the state after the event is a new state (boolean). Can be used to override the default dom comparison of Crawljax.
