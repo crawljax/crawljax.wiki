@@ -14,7 +14,7 @@ If you are familiar Maven, you can import Crawljax core as a Maven dependency in
 
 	<groupId>com.crawljax</groupId>
 	<artifactId>crawljax-core</artifactId>
-	<version>3.1</version>
+	<version>3.2</version>
 
 ### Downloading Crawljax
 You can also [download](http://crawljax.com/downloads/) crawljax and all the dependencies if you are not a Maven user. Extract the zip file and add all the jar libraries in the `/lib` directory to your classpath. 
