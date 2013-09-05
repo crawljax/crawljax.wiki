@@ -14,7 +14,7 @@ If you are familiar Maven, you can import Crawljax core as a Maven dependency in
 
 	<groupId>com.crawljax</groupId>
 	<artifactId>crawljax-core</artifactId>
-	<version>3.2</version>
+	<version>3.3</version>
 
 ### Downloading Crawljax
 You can also [download](http://crawljax.com/downloads/) crawljax and all the dependencies if you are not a Maven user. Extract the zip file and add all the jar libraries in the `/lib` directory to your classpath. 
@@ -94,16 +94,7 @@ builder.setDepth(2);
 ```
 
 ### Configuring the log
-The maven dependency of Crawljax comes without a Logger implementation for the [SLF4J-api](http://www.slf4j.org). To see the log, you have to provide one yourself. We like to use [Logback](http://logback.qos.ch). To use the default Logback configuration to see Crawljax output, just declare the Logback dependency in you pom:
-
-    <dependency>
-        <groupId>ch.qos.logback</groupId>
-        <artifactId>logback-classic</artifactId>
-        <version>1.0.9</version>
-    </dependency>
-
-This will print *all* output to the console. You can tame the output by creating a [Logback configuration file](http://logback.qos.ch/manual/configuration.html).
-
+Crawljax ships with [Logback](http://logback.qos.ch) enabled. You can use Logback in your application by defining a `logback.xml`. If you prefer another implementation of Slf4j, just exclude the logback dependency in your pom.
 
 ### Running Crawljax
 
