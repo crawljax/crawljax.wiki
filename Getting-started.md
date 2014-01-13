@@ -1,5 +1,5 @@
 ## Command-line
-The easiest way to run Crawljax is using the command line (CLI) distribution. You can download the zip from our site in the [download](http://crawljax.com/downloads/) section. Once you download the zip, running Crawljax can simply be done using the command:
+The easiest way to run Crawljax is using the command line (CLI) distribution. You can download the zip from our site in the [download](https://github.com/crawljax/crawljax/releases) section. Once you download the zip, running Crawljax can simply be done using the command:
 
 	java -jar crawljax-cli-<version>.jar http://your.site.com outputfolder
 	
