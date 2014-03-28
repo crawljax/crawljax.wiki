@@ -23,32 +23,22 @@ PostCrawlingPlugin 			| After the crawling | Generating test cases from the stat
 
 Furthermore, if your plugin generates output in the form of files, it should implement the GenerateOutput inteface. This class gives you an easy way to get the absolute path the end-user would like to save any output files to.
 
-## Plugin invocation points
-![Plugin invocation points](https://raw.github.com/crawljax/crawljax.github.com/source/wiki_images/Crawljax_plugins_flow.png)
-In the picture above the different invocation points for the different type of plugins are visible, blue boxes are the Plugin points and the yellow boxes are some of the decisions / or operations of the core.
-
 ## Example
-Imagine we would like to save each dynamic DOM state as a static HTML page. We can easily add this functionality to Crawljax by creating a plugin that implements the `OnNewStatePlugin` interface. When a new state is visited the `onNewState` method is called with a session object as its parameter. This allows us to get the current DOM from the browser and save it to a file:
+Imagine we would like to log each dynamic DOM state as a static HTML page. This is demoed in our[Advanced example](https://github.com/crawljax/crawljax/blob/master/examples/src/main/java/com/crawljax/examples/PluginExample.java). We can easily add this functionality to Crawljax by creating a plugin that implements the `OnNewStatePlugin` interface. When a new state is visited the `onNewState` method is called with a session object as its parameter. This allows us to get the current DOM from the browser and log it to the console:
 
 ```java
-import java.io.FileWriter;
-import com.crawljax.core.CrawlSession;
-import com.crawljax.core.plugin.OnNewStatePlugin;
-
 public class SamplePlugin implements OnNewStatePlugin {
 
-	@Override
-	public void onNewState(CrawlSession session) {
-		try {
-			String dom = session.getBrowser().getDom();
-			String fileName = session.getCurrentState().getName() + ".html";
-			FileWriter fw = new FileWriter(fileName, false);
-			fw.write(dom);
-			fw.close();
-		} catch (Exception e) {
-			e.printStackTrace();
-		}
-	}
+    @Override
+    public void onNewState(CrawlerContext context, StateVertex newState) {
+        // This will print the DOM when a new state is detected. You should see it in your console.
+        LOG.info("Found a new dom! Here it is:\n{}", context.getBrowser().getStrippedDom());
+    }
+
+    @Override
+    public String toString() {
+        return "Our example plugin";
+    }
 }
 ```
 
