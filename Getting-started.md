@@ -54,7 +54,7 @@ Often you want Crawljax not to click some special elements. For example you don'
 
 ```java
 // don't click elements in the top bar
-crawler.dontClick("a").underXPath("//DIV[@id='user']");
+builder.crawlRules.dontClick("a").underXPath("//DIV[@id='user']");
 ```
 
 Note: External links to other websites are automatically ignored by Crawljax.
