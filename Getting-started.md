@@ -32,14 +32,14 @@ We want Crawljax to do a full exploration of the website. Crawljax should theref
 ```java
 // click all anchor elements
 CrawljaxConfigurationBuilder builder = CrawljaxConfiguration.builderFor("http://your.website.com");
-builder.crawlRules.click("a");
+builder.crawlRules().click("a");
 ```
 
 Most websites also have buttons and submit buttons on forms which should also be clicked:
 
 ```java
 // click the submit buttons
-builder.crawlRules.click("input").withAttribute("type", "submit");
+builder.crawlRules().click("input").withAttribute("type", "submit");
 ```
 
 If we would run Crawljax with this specification it would click all the anchor elements and input buttons. There are often some links we don’t want to click, thus we should exclude these elements.
@@ -47,14 +47,14 @@ For example we are not interested in Language Tools so we specify that Crawljax 
 
 ```java
 // don't click elements with the text Language Tools
-builder.crawlRules.dontClick("a").withText("Language Tools");
+builder.crawlRules().dontClick("a").withText("Language Tools");
 ```
 
 Often you want Crawljax not to click some special elements. For example you don't want to click an anchor with `id='user'`. Using XPath, we specify those elements and configure Crawljax not to click them like so:
 
 ```java
 // don't click elements in the top bar
-builder.crawlRules.dontClick("a").underXPath("//DIV[@id='user']");
+builder.crawlRules().dontClick("a").underXPath("//DIV[@id='user']");
 ```
 
 Note: External links to other websites are automatically ignored by Crawljax.
@@ -80,7 +80,7 @@ input.field("q").setValue("Crawljax");
 When you specified all the form input values, add this to the configuration builder.
 
 ```java
-builder.setInputSpecification(input);
+builder.crawlRules().setInputSpec(input);
 ```
 
 Limiting the Crawling scope
