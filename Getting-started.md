@@ -7,7 +7,7 @@ To see more options, checkout the [the readme file](https://github.com/crawljax/
 
 ## Programmatic usage
 
-You can also start and control Crawljax programatically. For that you need the `core` module. You can either get it using Maven or by downloading it from our [(https://github.com/crawljax/crawljax/releases) section section and adding the jars separately.
+You can also start and control Crawljax programatically. For that you need the `core` module. You can either get it using Maven or by downloading it from our [releases](https://github.com/crawljax/crawljax/releases) section section and adding the jars separately.
 
 ### Maven
 If you are familiar Maven, you can import Crawljax core as a Maven dependency in your pom.xml:
