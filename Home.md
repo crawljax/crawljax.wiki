@@ -1,7 +1,5 @@
 Welcome to the crawljax wiki!
 
-General information about the project can be found on the [Crawljax website](http://crawljax.com).
-
 ## Using Crawljax
 - [[Getting-started]]
 - [Crawljax JavaDoc API](http://crawljax.com/apidocs/)
