@@ -14,7 +14,7 @@ If you are familiar Maven, you can import Crawljax core as a Maven dependency in
 
 	<groupId>com.crawljax</groupId>
 	<artifactId>crawljax-core</artifactId>
-	<version>3.6</version>
+	<version>5.0</version>
 
 
 ### Crawljax API
