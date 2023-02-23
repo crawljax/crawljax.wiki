@@ -18,7 +18,7 @@ If you are familiar Maven, you can import Crawljax core as a Maven dependency in
 
 
 ### Crawljax API
-Once you have the jars available in your project, you can control Crawljax using it's API. See [the examples](https://github.com/crawljax/crawljax/tree/master/examples/src/main/java/com/crawljax/examples) to get started. The JavaDoc API of the latest release is [available online](http://crawljax.com/apidocs/). 
+Once you have the jars available in your project, you can control Crawljax using it's API. See [the examples](https://github.com/crawljax/crawljax/tree/master/examples/src/main/java/com/crawljax/examples) to get started. The JavaDoc API of the latest release is [available online](https://javadoc.io/doc/com.crawljax/crawljax-core/latest/index.html). 
 
 #### Clicking Elements
 
