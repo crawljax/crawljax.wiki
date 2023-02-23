@@ -27,7 +27,7 @@ The general method to define which elements Crawljax should click and which it s
 1. Select a (large) set of elements to click to get good coverage. For example: often all anchor tags and button elements should be clicked.
 2. Exclude elements from the set which should NOT be clicked.
 
-We want Crawljax to do a full exploration of the website. Crawljax should therefore click on all the anchor elements (we can define any element type as a candidate clickable in Crawljax, for example, ``div``, ``span``, etc). This is demonstrated in [the advanced example](https://github.com/crawljax/crawljax/blob/master/examples/src/main/java/com/crawljax/examples/AdvancedExample.java)
+We want Crawljax to do a full exploration of the website. Crawljax should therefore click on all the anchor elements (we can define any element type as a candidate clickable in Crawljax, for example, ``div``, ``span``, etc). 
 
 ```java
 // click all anchor elements
