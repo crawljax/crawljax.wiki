@@ -105,10 +105,8 @@ CrawljaxConfigurationBuilder builder = CrawljaxConfiguration.builderFor(http://y
 We can specify the browser (ie, chrome, firefox, ...) that should be used for crawling and the number of browsers you want to use:
 
 ```java
-builder.setBrowserConfig(new BrowserConfiguration(BrowserType.FIREFOX, 2));
+builder.setBrowserConfig(new BrowserConfiguration(BrowserType.CHROME, 1));
 ```
-
-Firefox is the default browser in Crawljax (See also [WebDriver browsers](http://seleniumhq.org/docs/03_webdriver.html#selenium-webdriver-s-drivers)).
 
 Now we are ready to run Crawljax:
 
