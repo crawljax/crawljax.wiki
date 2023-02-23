@@ -2,8 +2,6 @@ Crawljax can easily be extended through plugins. Any programmer with basic Java 
 
 ## Plugin Template Generator
 
-It is possible to [generate a Crawljax project template](https://github.com/crawljax/crawljax/blob/master/plugin-archetype/README.md) through the Crawljax Maven archetype. 
-
 When using maven, all Crawljax plugins should inherit from [plugins parent pom](https://github.com/crawljax/crawljax/blob/master/plugins/pom.xml).
 
 ## Types of Plugins
@@ -24,7 +22,7 @@ PostCrawlingPlugin 			| After the crawling | Generating test cases from the stat
 Furthermore, if your plugin generates output in the form of files, it should implement the GenerateOutput inteface. This class gives you an easy way to get the absolute path the end-user would like to save any output files to.
 
 ## Example
-Imagine we would like to log each dynamic DOM state as a static HTML page. This is demoed in our[Advanced example](https://github.com/crawljax/crawljax/blob/master/examples/src/main/java/com/crawljax/examples/PluginExample.java). We can easily add this functionality to Crawljax by creating a plugin that implements the `OnNewStatePlugin` interface. When a new state is visited the `onNewState` method is called with a session object as its parameter. This allows us to get the current DOM from the browser and log it to the console:
+Imagine we would like to log each dynamic DOM state as a static HTML page. We can easily add this functionality to Crawljax by creating a plugin that implements the `OnNewStatePlugin` interface. When a new state is visited the `onNewState` method is called with a session object as its parameter. This allows us to get the current DOM from the browser and log it to the console:
 
 ```java
 public class SamplePlugin implements OnNewStatePlugin {
@@ -48,4 +46,3 @@ You can enable this plugin using the `addPlugin` method in the configuration bui
 
 * [Example plugin](https://github.com/crawljax/crawljax/blob/master/examples/src/main/java/com/crawljax/examples/PluginExample.java)
 * [Overview plugin](https://github.com/crawljax/crawljax/tree/master/plugins/crawloverview-plugin)
-* [Proxy plugin](https://github.com/crawljax/proxy-plugin)
