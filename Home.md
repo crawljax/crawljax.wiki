@@ -7,8 +7,8 @@ Welcome to the crawljax wiki!
 ## Writing Plugins
 - [[Writing a plugin]]
 
-## Contributing
-- [[Contributing to Crawljax code]]
+## Development
+- [[Crawljax Development]]
 
 ## Selenium WebDriver
 Crawljax uses [Selenium WebDriver](http://seleniumhq.org) APIs to drive different browsers.
