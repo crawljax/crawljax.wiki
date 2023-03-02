@@ -10,12 +10,11 @@ To see more options, checkout the [the readme file](https://github.com/crawljax/
 You can also start and control Crawljax programatically. For that you need the `core` module. You can either get it using Maven or by downloading it from our [releases](https://github.com/crawljax/crawljax/releases) section section and adding the jars separately.
 
 ### Maven
-If you are familiar Maven, you can import Crawljax core as a Maven dependency in your pom.xml:
+If you are familiar Maven, you can import Crawljax core (and its other artifacts) as a Maven dependency in your pom.xml:
 
 	<groupId>com.crawljax</groupId>
 	<artifactId>crawljax-core</artifactId>
-	<version>5.0</version>
-
+	<version>${crawljax-version}</version>
 
 ### Crawljax API
 Once you have the jars available in your project, you can control Crawljax using it's API. See [the examples](https://github.com/crawljax/crawljax/tree/master/examples/src/main/java/com/crawljax/examples) to get started. The JavaDoc API of the latest release is [available online](https://javadoc.io/doc/com.crawljax/crawljax-core/latest/index.html). 
