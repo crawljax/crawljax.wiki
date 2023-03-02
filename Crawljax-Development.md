@@ -3,7 +3,7 @@
 ## Requirements
 - [Apache Maven](http://maven.apache.org) to build and manage the dependencies of Crawljax. 
 - Java 11
-- One of the webdriver-supported web browsers installed (i.e., Chrome or Firefox).
+- Crawljax uses [Selenium WebDriver](http://seleniumhq.org) APIs to drive different browsers. You will need to have one of the WebDriver-supported web browsers (i.e., Chrome, Firefox, or Edge).
 
 ## Intellij setup guides
 
