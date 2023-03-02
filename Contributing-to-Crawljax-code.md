@@ -27,7 +27,10 @@ Provide proper JavaDoc comments, especially for public methods.
 - Use `mvn javadoc:javadoc` to generate the JavaDoc API (generated in target/site/apidocs).
 
 ## Formatting code
-Format the code according to the  [Intellij Java Google Style](https://github.com/crawljax/crawljax/blob/master/intellij-java-google-style.xml) file in the root dir.
+Format the code according to the [Plantir Java Format](https://github.com/palantir/palantir-java-format) file in the root dir. You can also use [Spotless](https://github.com/diffplug/spotless/tree/main/plugin-maven) to check and reformat the code using maven as follows:
+
+- `mvn spotless:check` 
+- `mvn spotless:apply`
 
 ## Pull-request checklist:
 
@@ -39,12 +42,11 @@ Format the code according to the  [Intellij Java Google Style](https://github.co
 
 # Deployment
 
-## Deployment Strategy
-Crawljax-related artifacts should be deployed to Maven repositories as follows: if all the third-party dependencies of an artifact are already available in Central, then the artifact should be deployed to Central as well via [Sonatype](https://oss.sonatype.org). Make sure to carefully read their [requirements and instructions](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide).
+## Builds and Releases 
+Crawljax-related artifacts are deployed to Maven central repository. You can also get builds from [Jitpack](https://jitpack.io/#crawljax/crawljax/).
 
-This holds for releases as well as snapshots.
 
-## Releasing Parent POMs
+## POM Hierarchy
 The hierarchy of the poms in Crawljax is as follows:
 
 * All crawljax artifacts inherit from crawljax [parent-pom](https://github.com/crawljax/crawljax/blob/master/pom.xml)
