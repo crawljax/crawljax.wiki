@@ -8,7 +8,7 @@ Welcome to the crawljax wiki!
 - [[Writing a plugin]]
 
 ## Development
-- [[Crawljax Development]]
+- [[Crawljax development]]
 
 ## Contributing
-- [CONTRIBUTING.md](https://github.com/crawljax/crawljax/blob/master/CONTRIBUTING.md)
+- [Contribution guidelines](https://github.com/crawljax/crawljax/blob/master/CONTRIBUTING.md)
